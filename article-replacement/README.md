@@ -1,5 +1,7 @@
 # What changes when you click Update?
 
+[A user reported on Primal](https://primal.net/e/nevent1qqsvmww99w0lz7lhms70mcpwq2knd2st94j0dpjgrg2k8w8fdzx686g07jh57) that after they republished a Nostr article at the same link, every relay they checked returned only the latest version. MyEditor could start the update without warning the writer that they might lose access to the previous version.
+
 Both captures show the same published article immediately after one click. The numbered markers are review notes. They only appear in these screenshots.
 
 ### Before · One signing request
@@ -83,6 +85,6 @@ Both captures show the same published article immediately after one click. The n
 
 </details>
 
-[Full windows without numbered markers](https://github.com/DoktorShift/my_editor/blob/d1da957249a7fa56b87fa54cca1bf531ec595c75/article-replacement/README.md) · [User report on Primal](https://primal.net/e/nevent1qqsvmww99w0lz7lhms70mcpwq2knd2st94j0dpjgrg2k8w8fdzx686g07jh57)
+[Full windows without numbered markers](https://github.com/DoktorShift/my_editor/blob/d1da957249a7fa56b87fa54cca1bf531ec595c75/article-replacement/README.md)
 
 The test opened *Kite Festival* on [dev](https://github.com/rinbal/my_editor/tree/b7a9ea6cd75cef15eb0c59792f9c9ea906c3920e) and [the proposed branch](https://github.com/DoktorShift/my_editor/tree/0d89d5b2b9648ba8f460866bc8accc182de8b689). A test signer recorded requests without signing. No article went live. The views show the bottom of the publishing sheet and the complete confirmation dialog, captured from Qt 6.11.1 offscreen on macOS.
